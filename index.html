@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GENERADOR DE CONTRASENA</title>
+    <link rel="stylesheet" href="style.css">
+    
+
+    <body class="centrar">
+
+        <div>
+            <header>
+                <h1>Generador de contrasena</h1>
+            </header>
+        
+            <section >
+                <h2>Personalice:</h2>
+
+                <div>
+                    <div class="contenedor-flex">
+                        <input class="contrasena" type="text" id= "contrasena-text" readonly/>
+                        <div>
+                            <button class="boton-copiar" onclick="copiarPassword()">copiar</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div>
+                    <label ><input class="input-tamano"  type="text" id="input">TAMANO</label>
+                </div>
+
+                <div class="contenedor-flex">
+                    <div class="contenedor-check">
+                        <div>
+                            <label><input type="checkbox"  id="checkbox1">MAYUSCULA</label>
+                        </div>
+
+                        <div>
+                            <label><input type="checkbox"  id="checkbox2">MINUSCULA</label>
+                        </div>
+                        
+                        <div>
+                            <label><input type="checkbox" id="checkbox3">SIMBOLOS</label>
+                        </div>
+
+                        <div>
+                            <label><input type="checkbox"  id="checkbox4">NUMEROS</label>
+
+                        </div>
+                    </div>
+                </div>
+
+               
+            </section>
+             <div>
+                <button class="boton-generar" onclick="passwordGenerator()">GENERAR PASSWORD</button>
+            </div>
+
+        </div>
+        
+        <script src="script.js"></script>
+
+    </body>
+</html>
